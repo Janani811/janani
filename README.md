@@ -18,10 +18,7 @@ npm run dev
 
 ## Search engines and visitor numbers
 
-Both IDs go in `src/lib/site.ts`; each stays off while empty.
-
-- **Google Search Console**: add the site as a "URL prefix" property, choose "HTML tag", and paste the `content` value into `GOOGLE_SITE_VERIFICATION`. After deploying, press Verify and submit `sitemap.xml` under Sitemaps.
-- **Google Analytics**: create a GA4 property with a Web data stream and paste its `G-` ID into `GOOGLE_ANALYTICS_ID`. Only the live address is counted. In the EU, UK and Switzerland it runs without cookies.
+Both codes go in `src/lib/site.ts`; each stays off while empty. The steps for Google Search Console, Tag Manager and Analytics are in [docs/analytics-and-seo.md](docs/analytics-and-seo.md).
 
 ## Content
 
