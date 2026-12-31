@@ -33,6 +33,9 @@ It goes into Tag Manager in the next step, never into the site's code; both woul
 
 Create a **Web** container, put its `GTM-` ID in `GOOGLE_TAG_MANAGER_ID`, and deploy. Then, in the container:
 
+Steps 1, 3 and 4 can be done in one go: Admin → **Import Container**, choose `tag-manager-click-tracking.json` from this
+folder, the existing workspace, and **Merge** (never Overwrite, which removes the Google tag).
+
 1. **Variables** (Data Layer Variable, version 2): `page_type`, `button_location`, `link_type`, `project_name`,
    `art_title`, `art_medium`.
 2. **Tag "Google tag"**: Tag ID = the `G-` ID, trigger *Initialization - All Pages*, configuration parameter
