@@ -5,6 +5,7 @@ import { flushSync } from "react-dom";
 import Image from "next/image";
 
 import { artGroups } from "../constants/constants";
+import { track } from "../lib/track";
 
 const all = artGroups.flatMap((g) => g.pieces.map((p) => ({ ...p, medium: g.label })));
 
@@ -134,6 +135,7 @@ export const ArtBook = () => {
   };
 
   const show = async (index: number) => {
+    track("view_art", { button_location: "art", art_title: all[index].title, art_medium: all[index].medium });
     await load(index);
     const mat = mats.current[index];
     if (mat) mat.style.viewTransitionName = "artwork";

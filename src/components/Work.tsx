@@ -17,7 +17,7 @@ export const Work = () => (
         ].filter((l) => l.href);
         const phone = p.cover.height > p.cover.width;
         return (
-          <article key={p.id} className={LAYOUT[i] ?? "half lilac"}>
+          <article key={p.id} data-project={p.title} className={LAYOUT[i] ?? "half lilac"}>
             <div data-paint="" className={phone ? "panel phones" : "panel"}>
               <Image src={p.cover.src} alt={`Screenshots of ${p.title}`} width={p.cover.width} height={p.cover.height} sizes="(max-width: 800px) 90vw, 640px" />
             </div>
